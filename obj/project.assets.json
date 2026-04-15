@@ -4891,23 +4891,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\munir\\.nuget\\packages\\": {},
+    "C:\\Users\\hp5cd\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\munir\\source\\repos\\Pharmasy_Backend\\PharmacyAPI.csproj",
+      "projectUniqueName": "C:\\Users\\hp5cd\\Pharmasy_Backend\\PharmacyAPI.csproj",
       "projectName": "PharmacyAPI",
-      "projectPath": "C:\\Users\\munir\\source\\repos\\Pharmasy_Backend\\PharmacyAPI.csproj",
-      "packagesPath": "C:\\Users\\munir\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\munir\\source\\repos\\Pharmasy_Backend\\obj\\",
+      "projectPath": "C:\\Users\\hp5cd\\Pharmasy_Backend\\PharmacyAPI.csproj",
+      "packagesPath": "C:\\Users\\hp5cd\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\hp5cd\\Pharmasy_Backend\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\munir\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\hp5cd\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -5012,6 +5012,24 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[9.0.13, 9.0.13]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[9.0.13, 9.0.13]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[9.0.13, 9.0.13]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[9.0.13, 9.0.13]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.AspNetCore.App": {
             "privateAssets": "none"
@@ -5020,7 +5038,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
